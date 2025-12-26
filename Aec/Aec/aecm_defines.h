@@ -14,7 +14,7 @@
 #define AECM_DYNAMIC_Q                 /* Turn on/off dynamic Q-domain. */
 
 /* Algorithm parameters */
-#define FRAME_LEN       80             /* Total frame length, 10 ms. */
+#define FRAME_LEN       40             /* Total frame length, 10 ms. */
 
 #define PART_LEN        64             /* Length of partition. */
 #define PART_LEN_SHIFT  7              /* Length of (PART_LEN * 2) in base 2. */
@@ -31,13 +31,13 @@
 
 /* Energy parameters */
 #define MAX_BUF_LEN     64           /* History length of energy signals. */
-#define FAR_ENERGY_MIN  1025         /* Lowest Far energy level: At least 2 */
+#define FAR_ENERGY_MIN  2050         /* Lowest Far energy level: At least 2 */
                                      /* in energy. */
-#define FAR_ENERGY_DIFF 929          /* Allowed difference between max */
+#define FAR_ENERGY_DIFF 1024          /* Allowed difference between max */
                                      /* and min. */
 #define ENERGY_DEV_OFFSET       0    /* The energy error offset in Q8. */
-#define ENERGY_DEV_TOL  400          /* The energy estimation tolerance (Q8). */
-#define FAR_ENERGY_VAD_REGION   230  /* Far VAD tolerance region. */
+#define ENERGY_DEV_TOL  100          /* The energy estimation tolerance (Q8). */
+#define FAR_ENERGY_VAD_REGION   50  /* Far VAD tolerance region. */
 
 /* Stepsize parameters */
 #define MU_MIN          10          /* Min stepsize 2^-MU_MIN (far end energy */
